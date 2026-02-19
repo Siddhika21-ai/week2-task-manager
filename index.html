@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A modern, interactive task manager application built with Vanilla JavaScript.">
+    <title>Task Manager | Week 2 Internship Project</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/theme.css">
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="background-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+
+    <main class="glass-container">
+        <header class="app-header">
+            <div class="logo-area">
+                <i class="fa-solid fa-check-double logo-icon"></i>
+                <h1>TaskFree</h1>
+            </div>
+            <div class="header-controls">
+                <div class="search-bar">
+                    <i class="fa-solid fa-search"></i>
+                    <input type="text" id="searchInput" placeholder="Search tasks...">
+                </div>
+                <button id="themeToggle" class="btn-icon" aria-label="Toggle Dark Mode">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+            </div>
+        </header>
+
+        <section class="task-form-section">
+            <form id="taskForm">
+                <div class="input-group full-width">
+                    <input type="text" id="taskInput" placeholder="What needs to be done?" required autocomplete="off">
+                </div>
+                <div class="form-row">
+                    <div class="input-group">
+                        <select id="priorityInput" aria-label="Select Priority">
+                            <option value="low">Low Priority</option>
+                            <option value="medium" selected>Medium Priority</option>
+                            <option value="high">High Priority</option>
+                        </select>
+                        <i class="fa-solid fa-flag select-icon"></i>
+                    </div>
+                    <div class="input-group">
+                        <input type="date" id="dueDateInput" aria-label="Select Due Date">
+                    </div>
+                    <button type="submit" class="btn-primary">
+                        <i class="fa-solid fa-plus"></i> Add Task
+                    </button>
+                </div>
+            </form>
+        </section>
+
+        <section class="task-stats">
+            <div class="stat-card">
+                <span class="stat-number" id="totalTasks">0</span>
+                <span class="stat-label">Total Tasks</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-number" id="completedTasks">0</span>
+                <span class="stat-label">Completed</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-number" id="activeTasks">0</span>
+                <span class="stat-label">Active</span>
+            </div>
+        </section>
+
+        <section class="task-controls">
+            <div class="filter-tabs">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="active">Active</button>
+                <button class="filter-btn" data-filter="completed">Completed</button>
+            </div>
+            <button id="clearCompletedBtn" class="btn-text">Clear Completed</button>
+        </section>
+
+        <div class="task-list-container">
+            <ul id="taskList" class="task-list">
+                <!-- Tasks will be injected here via JavaScript -->
+                <div class="empty-state" id="emptyState" style="display: none;">
+                    <i class="fa-solid fa-clipboard-list"></i>
+                    <p>No tasks found. Start by adding one!</p>
+                </div>
+            </ul>
+        </div>
+    </main>
+
+    <!-- Scripts -->
+    <script src="js/utils.js" type="module"></script>
+    <script src="js/storage.js" type="module"></script>
+    <script src="js/ui.js" type="module"></script>
+    <script src="js/app.js" type="module"></script>
+</body>
+</html>
