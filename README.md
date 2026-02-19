@@ -1,79 +1,80 @@
-# Interactive Task Manager (Week 2 Internship Project)
+📌 Interactive Task Manager – Week 2 Internship Project
+A feature-packed, professional Task Manager application built using Vanilla JavaScript, HTML5, and CSS3.
+This project demonstrates modular architecture, dynamic DOM manipulation, persistent state management using localStorage, and a modern Glassmorphism UI — all without any external frameworks.
 
-A professional, featured-packed Task Manager application built using **Vanilla JavaScript**, **CSS3**, and **HTML5**. This project demonstrates a modular architecture, modern Glassmorphism UI, and persistent local storage state management without any external frameworks.
+🔗 Live Demo:
+https://siddhika21-ai.github.io/week2-task-manager/
 
-## 🚀 Live Demo & Features
+🚀 Features
 
-### Core Functionality
-- **CRUD Operations**: Add, Read, Update (Toggle), Delete tasks.
-- **Task Filtering**: View All, Active, or Completed tasks.
-- **Search**: Real-time task searching.
-- **Persistence**: All data saved to `localStorage` (tasks and theme).
-- **Statistics**: Real-time counter for total, completed, and active tasks.
+🧩 Core Functionality
+CRUD Operations (Add, Toggle, Delete)
+Task Filtering (All / Active / Completed)
+Real-time Search
+Persistent Storage using localStorage
+Live Statistics Counter (Total / Completed / Active)
 
-### Advanced Features
-- **Drag & Drop**: Reorder tasks intuitively using HTML5 DnD API.
-- **Dark/Light Mode**: Toggle between themes with persistent preference.
-- **Glassmorphism UI**: Modern, aesthetic translucent design with background animations.
-- **Responsive Design**: Mobile-first architecture ensuring usability on all devices.
-- **Priority Levels**: Color-coded priorities (Low, Medium, High).
-- **Due Dates**: Track task deadlines with overdue indicators.
+✨ Advanced Features
+Drag & Drop Reordering (HTML5 DnD API)
+Dark / Light Mode (Persistent Theme)
+Glassmorphism UI Design
+Fully Responsive (Mobile-first)
+Priority Levels (Low / Medium / High)
+Due Dates with Overdue Indicators
+Clear Completed Tasks
 
-## 🛠️ Technical Architecture
-
-The project follows a modular ES6 architecture to separate concerns:
-
-```
+🛠️ Technical Architecture
+This project follows a modular ES6 architecture to ensure separation of concerns:
 week2-task-manager/
-│── index.html          # Semantic HTML5 structure
+│── index.html
 │── css/
-│   ├── style.css       # Main styles, layout, glassmorphism
-│   └── theme.css       # CSS Variables for theming (Dark/Light)
+│   ├── style.css
+│   └── theme.css
 │── js/
-│   ├── app.js          # Controller; initializes app and handles events
-│   ├── storage.js      # Model; handles localStorage abstraction
-│   ├── ui.js           # View; DOM manipulation and rendering
-│   └── utils.js        # Helper functions (UUID, Date formatting)
-```
+│   ├── app.js
+│   ├── storage.js
+│   ├── ui.js
+│   └── utils.js
 
-### Key Technical Concepts Used
-- **ES6 Modules**: `import`/`export` for clean code organization.
-- **Classes**: Object-oriented approach for `Storage`, `UI`, and `App`.
-- **LocalStorage API**: Persisting user data across sessions.
-- **Event Delegation**: Efficient event handling for dynamic lists.
-- **CSS Custom Properties**: Dynamic theming engine.
-- **HTML5 Drag and Drop API**: Native reordering capability.
-- **XSS Protection**: Basic input sanitization.
+Architecture Design
+app.js → Controller (Application logic & event binding)
+storage.js → Model (localStorage abstraction layer)
+ui.js → View (DOM manipulation & rendering)
+utils.js → Helper utilities (UUID, formatting)
 
-## 💻 How to Run Locally
+🧠 Technical Concepts Implemented
+ES6 Modules (import/export)
+Object-Oriented Programming (Classes)
+Event Delegation
+LocalStorage API
+HTML5 Drag & Drop API
+CSS Custom Properties (Theming)
+Dynamic Rendering & Re-rendering
+Basic Input Sanitization (XSS prevention)
 
-1. **Clone the repository** (or download the folder):
-   ```bash
-   git clone <repository-url>
-   ```
-2. **Navigate to the project directory**:
-   ```bash
-   cd week2-task-manager
-   ```
-3. **Open `index.html`**:
-   - You can simply double-click `index.html` to open it in your browser.
-   - For the best experience (and to avoid CORS issues with modules in some browsers), use a local server like `Live Server` in VS Code or Python:
-     ```bash
-     # Python 3
-     python -m http.server
-     # Then open http://localhost:8000
-     ```
 
-## 📸 Screenshots
+💻 How to Run Locally
 
-*(Add screenshots here for your portfolio)*
+Clone the repository:
+git clone https://github.com/Siddhika21-ai/week2-task-manager.git
+cd week2-task-manager
 
-## 📝 Internship Submission Details
+Open using a local server:
+Using VS Code Live Server
+Right-click index.html → Open with Live Server
 
-- **Project**: Interactive Task Manager
-- **Week**: 2
-- **Tech Stack**: HTML5, CSS3, Vanilla JavaScript
-- **Focus**: DOM Manipulation, LocalStorage, Event Handling, Modular JS
+OR using Python:
+python -m http.server
 
----
-*Built with ❤️ by Siddhika Agarwal*
+Then visit:
+http://localhost:8000
+
+
+🧪 Testing
+Verified localStorage persistence
+Tested filtering & search functionality
+Responsive testing via Chrome DevTools
+Console verified for error-free execution
+
+👩‍💻 Author
+Built with ❤️ by Siddhika Agarwal
